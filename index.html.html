@@ -42,9 +42,7 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
       <!-- Brand Logo -->
       <button onclick="switchTab('cards')" class="flex items-center gap-2.5 text-left focus:outline-none group">
-        <img src="logo-cdc.jpg" alt="Logo CDC & Survelan PKDHL"
-          onerror="this.style.display='none'"
-          class="h-9 w-9 sm:h-10 sm:w-10 rounded-lg object-cover border border-slate-200 dark:border-slate-700 bg-black shrink-0" />
+        <img src="logo-cdc.jpg" alt="CDC & SURVELAN PKDHL" onerror="this.style.display='none'" class="w-10 h-10 rounded-lg object-cover bg-black border border-slate-700/60 shrink-0" />
         <div class="flex items-center gap-1.5">
           <span class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white">Kamus</span>
           <span class="bg-[#14b8a6] text-slate-950 font-black text-sm px-2 py-0.5 rounded-md shadow-sm group-hover:scale-105 transition-transform">ID</span>
@@ -594,6 +592,7 @@
           <td class="py-3 px-4 text-slate-600 dark:text-slate-300 text-xs max-w-xs">${d.refLab}</td>
         </tr>
       `).join('');
+      // 3. A-Z Terms (removed)
     }
 
     // KPI Filter selection
