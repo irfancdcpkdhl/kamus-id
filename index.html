@@ -93,10 +93,10 @@
     <!-- Hero Heading -->
     <section class="mb-6">
       <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
-        CDC &amp; Surveillance<br class="hidden sm:block" /> Reference Hub
+        CDC &amp; Surveillance<br />Reference Hub
       </h1>
       <p class="mt-2 text-xs sm:text-sm font-semibold uppercase tracking-wider text-teal-600 dark:text-[#14b8a6]">
-        MOH 4th Edition 2026 · CDC PKD Hulu Langat
+        CDC &amp; Survelan PKD Hulu Langat
       </p>
     </section>
 
@@ -205,7 +205,7 @@
         </button>
         <button onclick="switchTab('aliran')" id="tab-aliran"
           class="tab-pill px-4 py-2 rounded-full text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors whitespace-nowrap">
-          e-Notifikasi
+          Guides
         </button>
         <button onclick="switchTab('about')" id="tab-about"
           class="tab-pill px-4 py-2 rounded-full text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors whitespace-nowrap">
@@ -422,9 +422,55 @@
         </div>
       </div>
       <p class="text-[11px] text-slate-500 dark:text-slate-400 text-center">
-        Nota: <strong>Hidup / Mati</strong> merujuk kepada Status Pesakit. Gred PPKP dikemas kini mengikut <strong>SSPA</strong> (U29→U5, U32→U6, U36→U7, U40→U8) —
-        <a href="https://docs.jpa.gov.my/docs/sspa/PP_SSPA_INDUK_COMBINED.pdf" target="_blank" rel="noopener noreferrer" class="text-teal-600 dark:text-[#14b8a6] hover:underline font-semibold">Rujukan Pekeliling SSPA (JPA)</a>.
+        Nota: <strong>Hidup / Mati</strong> merujuk kepada Status Pesakit.
       </p>
+
+      <!-- Bahagian 2 dalam Guides: Rujukan Makmal MKAK & SIMKA -->
+      <div class="pt-3 border-t border-slate-200 dark:border-slate-800 space-y-4">
+        <div class="bg-white dark:bg-[#1e293b] border border-slate-200 dark:border-slate-700 rounded-2xl p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 class="text-lg font-extrabold text-slate-900 dark:text-white">RUJUKAN MAKMAL MKAK &amp; SIMKA</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Talian penting, semakan keputusan &amp; panduan penghantaran sampel klinikal (NPHL Test Handbook)</p>
+          </div>
+          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-blue-500/15 text-blue-700 dark:text-blue-300 border border-blue-500/30 w-fit">
+            MKAK Sg. Buloh
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-white dark:bg-[#1e293b] border border-slate-200 dark:border-slate-700 rounded-2xl p-5 shadow-sm space-y-3">
+            <h3 class="text-sm font-extrabold uppercase tracking-wider text-teal-600 dark:text-[#14b8a6]">Panduan Ringkas Sampel MKAK</h3>
+            <ul class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 space-y-2 leading-relaxed">
+              <li><strong class="text-slate-900 dark:text-white">VTM (2–8°C):</strong> Swab Virologi (HFMD, Influenza, Measles, Rabies, COVID-19). Hantar ≤48 jam (jika &gt;48 jam, simpan pada -70°C).</li>
+              <li><strong class="text-slate-900 dark:text-white">Cary-Blair (Suhu bilik):</strong> <em>Rectal swab</em> bakteria enterik (wajib ada kesan najis / <em>faecal staining</em>).</li>
+              <li><strong class="text-slate-900 dark:text-white">Amies (Suhu bilik):</strong> Swab tekak / NP / mata / genital untuk kultur bakteria.</li>
+              <li><strong class="text-amber-600 dark:text-amber-400">Elak Penolakan:</strong> Pastikan borang lengkap (Nama, IC/RN, tarikh onset &amp; ambil sampel, cop/tandatangan) serta sampel tidak bocor atau <em>haemolysed</em>.</li>
+            </ul>
+          </div>
+
+          <div class="bg-white dark:bg-[#1e293b] border border-slate-200 dark:border-slate-700 rounded-2xl p-5 shadow-sm space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="text-sm font-extrabold uppercase tracking-wider text-blue-600 dark:text-blue-400">Talian MKAK &amp; SIMKA</h3>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-blue-500/15 text-blue-700 dark:text-blue-300 border border-blue-500/30">24H Wabak</span>
+            </div>
+            <div class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 space-y-2 leading-relaxed">
+              <p><strong class="text-slate-900 dark:text-white">Waktu Operasi Biasa:</strong> Isnin – Jumaat, 7:30 pagi – 6:00 petang</p>
+              <p><strong class="text-orange-600 dark:text-orange-400">Hotline Wabak (24 Jam):</strong> <a href="tel:0172197439" class="font-bold underline hover:text-teal-500">017-219 7439</a> <span class="text-xs text-slate-500 dark:text-slate-400">(maklum on-call sebelum hantar sampel wabak)</span></p>
+              <p><strong class="text-slate-900 dark:text-white">Talian Am MKAK:</strong> <a href="tel:0361261200" class="font-semibold underline hover:text-teal-500">03-6126 1200</a></p>
+              <p class="text-xs text-slate-500 dark:text-slate-400">
+                Sambungan: Molekular Virologi (<strong>1321</strong>) · Isolasi Virus (<strong>1315/1325</strong>) · Bakteriologi (<strong>1329/1330</strong>) · TB (<strong>1327/1328</strong>) · Parasitologi (<strong>2002</strong>)
+              </p>
+              <div class="pt-1">
+                <a href="https://simka.moh.gov.my/result/" target="_blank" rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-blue-500/15 hover:bg-blue-500/25 text-blue-700 dark:text-blue-300 border border-blue-500/30 text-xs font-bold transition-colors">
+                  <span>Semak Keputusan SIMKA</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- VIEW 5: About -->
@@ -435,7 +481,7 @@
           <h2 class="text-lg font-extrabold text-slate-900 dark:text-white">Mengenai Kamus ID</h2>
         </div>
         <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-          Kamus ID ialah hab rujukan digital pantas untuk pasukan <strong class="text-slate-900 dark:text-white">Unit CDC &amp; Survelan, PKD Hulu Langat</strong>. Ia memudahkan semakan maklumat penyakit berjangkit, tempoh notifikasi, keperluan makmal, tempoh inkubasi (1 IP &amp; 2 IP) beserta kalkulator tarikh, serta aliran kerja e-Notifikasi dalam satu platform.
+          Kamus ID ialah hab rujukan digital sehenti yang dibangunkan khas bagi menyokong kelancaran operasi pasukan <strong class="text-slate-900 dark:text-white">Unit CDC &amp; Survelan, PKD Hulu Langat</strong> serta rakan tugas kesihatan awam di lapangan. Platform ini menghimpunkan maklumat kritikal berkaitan penyakit berjangkit termasuk <strong class="text-slate-900 dark:text-white">58 penyakit wajib notifikasi (Akta 342)</strong>, kod ICD-11, tempoh &amp; kategori notifikasi, keperluan pengesahan makmal, definisi wabak, pengiraan <strong class="text-slate-900 dark:text-white">Tempoh Inkubasi (1 IP &amp; 2 IP)</strong> secara interaktif, aliran proses kerja <strong class="text-slate-900 dark:text-white">e-Notifikasi</strong>, serta panduan pengendalian spesimen dan talian penting <strong class="text-slate-900 dark:text-white">MKAK &amp; SIMKA</strong> — semuanya direka supaya pantas dicapai melalui telefon pintar atau komputer pada bila-bila masa.
         </p>
       </div>
 
@@ -443,7 +489,8 @@
         <div class="bg-white dark:bg-[#1e293b] border border-slate-200 dark:border-slate-700 rounded-2xl p-5 shadow-sm space-y-2.5">
           <h3 class="text-sm font-extrabold uppercase tracking-wider text-teal-600 dark:text-[#14b8a6]">Sumber Rujukan</h3>
           <ul class="text-sm text-slate-600 dark:text-slate-300 space-y-2 list-disc list-inside leading-relaxed">
-            <li><em>Case Definitions for Infectious Diseases in Malaysia</em>, Bahagian Kawalan Penyakit, Kementerian Kesihatan Malaysia (KKM).</li>
+            <li><em>Case Definitions for Infectious Diseases in Malaysia</em> (4th Edition, 2026), Bahagian Kawalan Penyakit, KKM.</li>
+            <li><em>The National Public Health Laboratory (NPHL) Test Handbook</em> (2nd Edition, 2022), MKAK Sungai Buloh, KKM.</li>
             <li>Garis panduan dan pekeliling berkaitan yang berkuat kuasa.</li>
           </ul>
         </div>
@@ -455,6 +502,53 @@
           </p>
         </div>
       </div>
+
+      <!-- Penghargaan & Usaha Sama Pasukan -->
+      <div class="bg-white dark:bg-[#1e293b] border border-slate-200 dark:border-slate-700 rounded-2xl p-5 sm:p-6 shadow-sm space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#14b8a6]"></span>
+            <h3 class="text-sm font-extrabold uppercase tracking-wider text-teal-600 dark:text-[#14b8a6]">Contributors &amp; Credits</h3>
+          </div>
+          <span class="text-[11px] font-bold text-teal-700 dark:text-[#14b8a6] bg-teal-500/10 border border-teal-500/25 px-2.5 py-1 rounded-lg">
+            Edisi 2027
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm">
+          <!-- Penasihat / Ketua Bahagian -->
+          <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80">
+            <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-1">Penasihat · Ketua Bahagian</div>
+            <div class="font-bold text-slate-900 dark:text-white">Dr. Faridah binti Jafri</div>
+          </div>
+
+          <!-- Semakan Teknikal / Ketua Unit -->
+          <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80">
+            <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-1">Semakan Teknikal · Ketua Unit</div>
+            <div class="font-bold text-slate-900 dark:text-white leading-snug">
+              Dr. Lai Chee Yuan<br />Dr. Nur Saadah binti Yakup
+            </div>
+          </div>
+
+          <!-- Pembangunan Digital -->
+          <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80 flex items-center gap-3">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-teal-500/15 text-teal-600 dark:text-[#14b8a6] font-extrabold text-xs border border-teal-500/30 shrink-0">II</span>
+            <div>
+              <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-0.5">Inisiatif &amp; Pembangunan Digital</div>
+              <div class="font-bold text-slate-900 dark:text-white">Irfan Irsyaduddin bin Ismail</div>
+            </div>
+          </div>
+
+          <!-- Pasukan CDC & Survelan -->
+          <div class="p-3.5 rounded-xl bg-teal-500/10 border border-teal-500/25 flex items-center gap-3">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-[#14b8a6] text-slate-950 font-black text-xs shrink-0">CDC</span>
+            <div>
+              <div class="text-[10px] font-bold uppercase tracking-wider text-teal-700 dark:text-[#14b8a6] mb-0.5">Usaha Sama Pasukan</div>
+              <div class="font-bold text-slate-900 dark:text-white">Pasukan Unit CDC &amp; Survelan, PKD Hulu Langat</div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
   </main>
@@ -462,16 +556,13 @@
   <!-- Subtle Footer -->
   <footer class="border-t border-slate-200 dark:border-slate-800 py-6 pb-28 md:pb-6 px-4 text-center text-xs text-slate-500 dark:text-slate-400 space-y-1.5">
     <p>
-      Kamus ID · <strong class="text-slate-700 dark:text-slate-300">CDC PKD Hulu Langat</strong> · Ref : MOH 4th Edition 2026
+      Kamus ID · <strong class="text-slate-700 dark:text-slate-300">CDC PKD Hulu Langat</strong> · Ref : MOH 4th Edition 2026 &amp; NPHL 2nd Edition 2022
     </p>
     <p>
-      <strong class="text-slate-700 dark:text-slate-300">Source:</strong> Case Definitions for Infectious Diseases in Malaysia, 4th Edition 2026, Disease Control Division, Ministry of Health Malaysia.
+      <strong class="text-slate-700 dark:text-slate-300">Sources:</strong> Case Definitions for Infectious Diseases in Malaysia (4th Ed. 2026) &amp; NPHL Test Handbook (2nd Ed. 2022), Ministry of Health Malaysia.
     </p>
     <p>
-      This is an unofficial digital copy for team reference. The published PDF is the authoritative source.
-    </p>
-    <p class="opacity-80">
-      Content: 4th Edition 2026, updated 2026-11-20.
+      This is an unofficial digital copy for team reference. Official published documents remain the authoritative source.
     </p>
   </footer>
 
@@ -492,7 +583,7 @@
       </button>
       <button onclick="switchTab('aliran')" id="mob-tab-aliran" class="mob-tab-btn flex-1 flex flex-col items-center gap-0.5 py-2 px-1 rounded-xl text-[10px] font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
-        <span>e-Notifikasi</span>
+        <span>Guides</span>
       </button>
       <button onclick="switchTab('about')" id="mob-tab-about" class="mob-tab-btn flex-1 flex flex-col items-center gap-0.5 py-2 px-1 rounded-xl text-[10px] font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
@@ -512,7 +603,7 @@
 
   <!-- Detail Modal -->
   <div id="detailModal" onclick="closeModal(event)" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white dark:bg-[#1e293b] border border-slate-200 dark:border-slate-700 rounded-2xl max-w-lg w-full p-6 shadow-2xl transform transition-all">
+    <div class="bg-white dark:bg-[#1e293b] border border-slate-200 dark:border-slate-700 rounded-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 shadow-2xl transform transition-all">
       <div class="flex items-start justify-between gap-4 mb-4">
         <div>
           <span id="modalNo" class="text-xs font-bold uppercase tracking-wider text-teal-600 dark:text-[#14b8a6]"></span>
@@ -541,6 +632,18 @@
             <div id="modalLabLabel" class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">Lab Needed to Notify</div>
             <div id="modalLab" class="font-semibold text-slate-900 dark:text-white"></div>
           </div>
+        </div>
+
+        <!-- Ringkasan Notifikasi & Definisi Wabak (4th Edition 2026) -->
+        <div id="modalNoteBox" class="hidden p-3.5 rounded-xl bg-teal-500/10 border border-teal-500/30 text-xs text-slate-700 dark:text-slate-200 leading-relaxed">
+          <div class="text-[10px] font-bold uppercase tracking-wider text-teal-700 dark:text-[#14b8a6] mb-1">Notifikasi &amp; Definisi Wabak</div>
+          <div id="modalNoteText"></div>
+        </div>
+
+        <!-- Rujukan Sampel & Borang MKAK (NPHL Test Handbook 2022) -->
+        <div id="modalSampleBox" class="hidden p-3.5 rounded-xl bg-blue-500/10 border border-blue-500/30 text-xs text-slate-700 dark:text-slate-200 leading-relaxed">
+          <div class="text-[10px] font-bold uppercase tracking-wider text-blue-700 dark:text-blue-400 mb-1">Sampel &amp; Borang MKAK</div>
+          <div id="modalSampleText"></div>
         </div>
 
         <!-- Kalkulator Tarikh IP (Hanya dipaparkan untuk tab IP) -->
@@ -593,66 +696,66 @@
 
   <!-- Application Data & Logic -->
   <script>
-    // Complete list of 58 notifiable infectious diseases (verbatim + Malay search aliases + Sub-unit)
+    // Complete list of 58 notifiable infectious diseases (verbatim + ICD-11 + Malay search aliases + Sub-unit + Notes from 4th Ed 2026 + Sample Info from NPHL Handbook 2022)
     const diseases = [
-      { id: 1, name: "Acute Flaccid Paralysis (AFP)", alias: "lumpuh", subunit: "VPD", type: "Administrative", duration: "7 days", labNeeded: "No", refLab: "IMR" },
-      { id: 2, name: "Acute Poliomyelitis", alias: "polio", subunit: "VPD", type: "Mandatory", duration: "24 hours", labNeeded: "Yes", refLab: "IMR" },
-      { id: 3, name: "Acute Respiratory Infection (ARI)", alias: "saluran pernafasan", subunit: "SURVELAN", type: "Administrative (Sentinel)", duration: "24 hours for cluster", labNeeded: "No", refLab: "NPHL, IMR, UMMC" },
-      { id: 4, name: "Acquired Immunodeficiency Syndrome (AIDS)", alias: "aids hiv", subunit: "HIV", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "—" },
-      { id: 5, name: "Avian Influenza (AI) in Human", alias: "selesema burung", subunit: "SURVELAN", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR" },
-      { id: 6, name: "Brucellosis", alias: "", subunit: "ZOONOSIS", type: "Administrative", duration: "7 days", labNeeded: "Yes", refLab: "NPHL, IMR" },
-      { id: 7, name: "Chancroid", alias: "", subunit: "HIV", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "—" },
-      { id: 8, name: "Chikungunya", alias: "", subunit: "VEKTOR", type: "Administrative", duration: "24 hours", labNeeded: "Yes", refLab: "NPHL" },
-      { id: 9, name: "Chlamydial Infection", alias: "klamidya", subunit: "HIV", type: "Administrative", duration: "7 days", labNeeded: "Yes", refLab: "—" },
-      { id: 10, name: "Cholera", alias: "taun", subunit: "FWBD", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL" },
-      { id: 11, name: "Conjunctivitis", alias: "sakit mata", subunit: "SURVELAN", type: "Event-based", duration: "24 hours for cluster", labNeeded: "No", refLab: "NPHL" },
-      { id: 12, name: "COVID-19", alias: "corona korona", subunit: "ZOONOSIS", type: "Mandatory", duration: "24 hours", labNeeded: "Yes", refLab: "NPHL, IMR" },
-      { id: 13, name: "Dengue Fever", alias: "denggi", subunit: "VEKTOR", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL" },
-      { id: 14, name: "Diphtheria", alias: "difteria", subunit: "VPD", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "IMR" },
-      { id: 15, name: "Dysentery", alias: "disenteri cirit birit berdarah", subunit: "FWBD", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "NPHL, IMR" },
-      { id: 16, name: "Ebola", alias: "", subunit: "SURVELAN", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR" },
-      { id: 17, name: "Food Poisoning", alias: "keracunan makanan", subunit: "FWBD", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL; USM - chemical and toxin poisoning; UM - mushroom poisoning; UMS - mushroom poisoning" },
-      { id: 18, name: "Gonococcal Infections", alias: "gonorea", subunit: "HIV", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "—" },
-      { id: 19, name: "Haemophilus Influenzae Disease", alias: "", subunit: "SURVELAN", type: "Laboratory", duration: "NA", labNeeded: "Yes", refLab: "IMR" },
-      { id: 20, name: "Hand, Foot and Mouth Disease (HFMD)", alias: "tangan kaki mulut", subunit: "ZOONOSIS", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR" },
-      { id: 21, name: "HIV Infection", alias: "hiv", subunit: "HIV", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "—" },
-      { id: 22, name: "Influenza-like Illness (ILI)", alias: "selesema", subunit: "SURVELAN", type: "Administrative (Sentinel)", duration: "24 hours for cluster", labNeeded: "No", refLab: "NPHL, IMR, UMMC" },
-      { id: 23, name: "Life Threatening Microorganism", alias: "", subunit: "SURVELAN", type: "Immediately Notifiable Condition", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR, Other designated national or international reference laboratories as determined by the Ministry of Health Malaysia." },
-      { id: 24, name: "Leprosy (Hansen’s Disease)", alias: "kusta", subunit: "TIBI", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "NPHL" },
-      { id: 25, name: "Leptospirosis", alias: "kencing tikus", subunit: "ZOONOSIS", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR" },
-      { id: 26, name: "Lymphatic Filariasis", alias: "untut", subunit: "VEKTOR", type: "Administrative", duration: "7 days", labNeeded: "Yes", refLab: "NPHL, IMR" },
-      { id: 27, name: "Malaria", alias: "", subunit: "VEKTOR", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "NPHL, IMR" },
-      { id: 28, name: "Marburg Virus Disease (MVD)", alias: "", subunit: "SURVELAN", type: "Administrative", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR" },
-      { id: 29, name: "Measles", alias: "campak", subunit: "VPD", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL" },
-      { id: 30, name: "Melioidosis", alias: "", subunit: "ZOONOSIS", type: "Administrative", duration: "7 days", labNeeded: "Yes", refLab: "NPHL, IMR" },
-      { id: 31, name: "Middle East Respiratory Syndrome Coronavirus (MERS-CoV)", alias: "mers", subunit: "ZOONOSIS", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR" },
-      { id: 32, name: "Mpox", alias: "monkeypox cacar monyet", subunit: "ZOONOSIS", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR" },
-      { id: 33, name: "Mumps", alias: "beguk", subunit: "VPD", type: "Event-based", duration: "24 hours for cluster", labNeeded: "No", refLab: "NPHL" },
-      { id: 34, name: "Nipah Virus (NiV) Infection", alias: "nipah", subunit: "SURVELAN", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR" },
-      { id: 35, name: "Pertussis (Whooping Cough)", alias: "batuk kokol", subunit: "VPD", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "NPHL" },
-      { id: 36, name: "Plague", alias: "hawar", subunit: "ZOONOSIS", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR" },
-      { id: 37, name: "Q Fever", alias: "", subunit: "SURVELAN", type: "Laboratory", duration: "7 days", labNeeded: "Yes", refLab: "NPHL" },
-      { id: 38, name: "Rabies", alias: "anjing gila", subunit: "ZOONOSIS", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR, Veterinary Research Institute" },
-      { id: 39, name: "Relapsing Fever", alias: "", subunit: "VEKTOR", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "NPHL, IMR" },
-      { id: 40, name: "Rubella", alias: "", subunit: "VPD", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL" },
-      { id: 41, name: "Rubella - Congenital Syndrome", alias: "", subunit: "VPD", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "NPHL" },
-      { id: 42, name: "Salmonellosis", alias: "", subunit: "FWBD", type: "Laboratory", duration: "7 days", labNeeded: "Yes", refLab: "NPHL, IMR" },
-      { id: 43, name: "Severe Acute Respiratory Infection (SARI)", alias: "sari", subunit: "SURVELAN", type: "Administrative (Sentinel)", duration: "24 hours for cluster", labNeeded: "No", refLab: "IMR, UMMC" },
-      { id: 44, name: "Severe Acute Respiratory Syndrome (SARS)", alias: "sars", subunit: "SURVELAN", type: "Administrative", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR, UMMC" },
-      { id: 45, name: "Syphilis", alias: "sifilis", subunit: "HIV", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "—" },
-      { id: 46, name: "Tetanus Neonatorum or Neonatal Tetanus", alias: "kancing gigi", subunit: "VPD", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "—" },
-      { id: 47, name: "Tetanus - Other", alias: "kancing gigi", subunit: "VPD", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "—" },
-      { id: 48, name: "Tuberculosis", alias: "tibi tb batuk kering", subunit: "TIBI", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL" },
-      { id: 49, name: "Typhoid/ Paratyphoid", alias: "demam kepialu", subunit: "FWBD", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "NPHL, IMR" },
-      { id: 50, name: "Typhus and Other Rickettsioses", alias: "tifus", subunit: "MALARIA", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "IMR; Hospital Raja Permaisuri Bainun (Northen Region); Hospital Sungai Buloh (Central Region); Hospital Sultan Ismail (Southern Region); Hospital Sultanah Zahirah (East Coast Region)" },
-      { id: 51, name: "Viral Hepatitis A", alias: "hepatitis a", subunit: "FWBD", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "NPHL" },
-      { id: 52, name: "Viral Hepatitis B", alias: "hepatitis b", subunit: "VPD", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "IMR" },
-      { id: 53, name: "Viral Hepatitis C", alias: "hepatitis c", subunit: "HIV", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "—" },
-      { id: 54, name: "Viral Hepatitis – Others (Hepatitis D and Hepatitis E)", alias: "hepatitis d e", subunit: "SURVELAN", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "IMR" },
-      { id: 55, name: "Viral Japanese Encephalitis", alias: "je", subunit: "VEKTOR", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "NPHL" },
-      { id: 56, name: "Yaws", alias: "puru", subunit: "ZOONOSIS", type: "Administrative", duration: "7 days", labNeeded: "Yes", refLab: "NPHL, IMR" },
-      { id: 57, name: "Yellow Fever", alias: "demam kuning", subunit: "SURVELAN", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR" },
-      { id: 58, name: "Zika Virus Disease", alias: "zika", subunit: "VEKTOR", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR" }
+      { id: 1, name: "Acute Flaccid Paralysis (AFP)", icd11: "MB50–MB5Z", alias: "lumpuh", subunit: "VPD", type: "Administrative", duration: "7 days", labNeeded: "No", refLab: "IMR", note: "Notifikasi semua kes suspected (7 hari). Ambil 2 sampel najis (selang ≥24 jam) dalam tempoh 14 hari dari tarikh onset.", sample: "2 sampel najis segar (selang ≥24 jam, diambil ≤14 hari onset) · 2–8°C · Hantar ke IMR." },
+      { id: 2, name: "Acute Poliomyelitis", icd11: "1C81", alias: "polio", subunit: "VPD", type: "Mandatory", duration: "24 hours", labNeeded: "Yes", refLab: "IMR", note: "Notifikasi dalam 24 jam. 1 kes = Kecemasan/Wabak kebangsaan.", sample: "2 sampel najis segar (selang ≥24 jam, diambil ≤14 hari onset) · 2–8°C · Hantar ke IMR." },
+      { id: 3, name: "Acute Respiratory Infection (ARI)", icd11: "CA07–CA40", alias: "saluran pernafasan", subunit: "SURVELAN", type: "Administrative (Sentinel)", duration: "24 hours for cluster", labNeeded: "No", refLab: "NPHL, IMR, UMMC", note: "Notifikasi kluster (≥2 kes dalam tempoh 24 jam) dalam 24 jam.", sample: "Nasal / Throat / NP swab dalam VTM (ambil ≤5 hari onset) · 2–8°C · Borang MKAK-BPU-U01." },
+      { id: 4, name: "Acquired Immunodeficiency Syndrome (AIDS)", icd11: "1C60–1C62.Z", alias: "aids hiv", subunit: "HIV", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "—", note: "Notifikasi sekali sahaja bagi setiap kes AIDS (HIV+ dengan tanda Stage 4 atau CD4 <200)." },
+      { id: 5, name: "Avian Influenza (AI) in Human", icd11: "1E31 & XN4TT", alias: "selesema burung", subunit: "SURVELAN", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR", note: "Notifikasi semua kes suspected (24 jam) & kongsi ke DVS. 1 kes disahkan = Wabak.", sample: "Throat / NP swab dalam VTM atau Sputum/NPA (1–3 mL, ≤5 hari onset) · 2–8°C · Borang MKAK-BPU-U01." },
+      { id: 6, name: "Brucellosis", icd11: "1B95", alias: "", subunit: "ZOONOSIS", type: "Administrative", duration: "7 days", labNeeded: "Yes", refLab: "NPHL, IMR", note: "Notifikasi kes probable & confirmed (7 hari). Wabak: >1 kes dalam 1 IP (60 hari).", sample: "Serum 3 mL (Plain tube, IgM/IgG/BrucellaCapt) · 2–8°C · Atau isolat kultur pada Blood Agar · Borang MKAK-BPU-U01/Rev2018." },
+      { id: 7, name: "Chancroid", icd11: "1A90", alias: "", subunit: "HIV", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "—", note: "Notifikasi kes probable & confirmed (7 hari)." },
+      { id: 8, name: "Chikungunya", icd11: "1D40", alias: "", subunit: "VEKTOR", type: "Administrative", duration: "24 hours", labNeeded: "Yes", refLab: "NPHL", note: "Notifikasi semua kes confirmed (24 jam).", sample: "Serum 1–3 mL (Plain tube, ambil ≤5 hari onset untuk qRT-PCR) · 2–8°C · Borang MKAK-BPU-U01." },
+      { id: 9, name: "Chlamydial Infection", icd11: "1C20–1C2Z", alias: "klamidya", subunit: "HIV", type: "Administrative", duration: "7 days", labNeeded: "Yes", refLab: "—", note: "Notifikasi semua kes confirmed (7 hari)." },
+      { id: 10, name: "Cholera", icd11: "1A00", alias: "taun", subunit: "FWBD", type: "Mandatory", duration: "24 hours", labNeeded: "Yes", refLab: "NPHL", note: "Notifikasi semua kes suspected (24 jam), tetapi hanya kes confirmed didaftarkan. Pembawa asimptomatik tidak perlu daftar.", sample: "Najis segar 3–5 mL (bekas steril, hantar <2 jam pada 2–8°C) atau Rectal swab dalam Cary-Blair (suhu bilik, wajib ada kesan najis) · Borang MKAK-BPU-U01/Rev2018." },
+      { id: 11, name: "Conjunctivitis", icd11: "9A60–9A60.Z", alias: "sakit mata", subunit: "SURVELAN", type: "Event-based", duration: "24 hours for cluster", labNeeded: "No", refLab: "NPHL", note: "Notifikasi kluster (24 jam). Pemantauan lapangan selama 2 IP (sehingga 14 hari).", sample: "Swab mata/konjunktiva: letak dalam VTM (2–8°C) untuk ujian Virologi, atau Amies (suhu bilik) untuk Bakteriologi · Borang MKAK-BPU-U01." },
+      { id: 12, name: "COVID-19", icd11: "RA01.0", alias: "corona korona", subunit: "ZOONOSIS", type: "Mandatory", duration: "24 hours", labNeeded: "Yes", refLab: "NPHL, IMR", note: "Notifikasi semua kes confirmed (24 jam). Jangkitan semula didaftarkan selepas 90 hari.", sample: "Combined NP & OP swab dalam VTM atau Saliva (bekas steril) · 2–8°C · Borang MKAK-BPU-U01." },
+      { id: 13, name: "Dengue Fever", icd11: "1D20–1D2Z", alias: "denggi", subunit: "VEKTOR", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL", note: "Notifikasi semua kes suspected (24 jam). Sebarang perubahan kepada Severe Dengue perlu dinotifikasi semula.", sample: "Serum 2–4 mL (Plain tube) atau CSF 1 mL · 2–8°C · Borang MKAK-BPU-D02 / MKAK-BPU-U01." },
+      { id: 14, name: "Diphtheria", icd11: "1C17", alias: "difteria", subunit: "VPD", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "IMR", note: "Notifikasi semua kes suspected (24 jam); hanya kes confirmed didaftarkan. PCR sahaja bukan ujian pengesahan.", sample: "Throat / NP swab dalam Amies clear (suhu bilik) atau NPA / eksudat pseudomembran (2–8°C) · Borang MKAK-BPU-U01/Rev2018." },
+      { id: 15, name: "Dysentery", icd11: "1A40.Z", alias: "disenteri cirit birit berdarah", subunit: "FWBD", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "NPHL, IMR", note: "Notifikasi semua kes suspected (7 hari); hanya kes dengan patogen disenteri didaftarkan.", sample: "Najis segar 3–5 g (bekas steril, <2 jam pada 2–8°C) atau Rectal swab dalam Cary-Blair (suhu bilik, wajib ada kesan najis) · Borang MKAK-BPU-U01/Rev2018." },
+      { id: 16, name: "Ebola", icd11: "1D60.0–1D60.0Z", alias: "", subunit: "SURVELAN", type: "Mandatory", duration: "24 hours", labNeeded: "Yes", refLab: "NPHL, IMR", note: "Notifikasi semua kes suspected (24 jam). BSL-4 / Risk Group 4. Pantau kontak selama 21 hari.", sample: "Serum 1–3 mL (Plain tube, triple packaging) · 2–8°C · WAJIB maklum MKAK sebelum ambil sampel · Borang MKAK-BPU-U01." },
+      { id: 17, name: "Food Poisoning", icd11: "1A10–1A1Z", alias: "keracunan makanan", subunit: "FWBD", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL; USM - chemical and toxin poisoning; UM - mushroom poisoning; UMS - mushroom poisoning", note: "Notifikasi dalam 24 jam tanpa perlu tunggu makmal. Wabak: ambil ≥10 sampel klinikal (atau 10% jika >100 kes).", sample: "Klinikal: Najis segar 3–5 g (<2 jam, 2–8°C) atau Rectal swab dlm Cary-Blair (suhu bilik; VTM jika disyaki virus). Makanan: ≥250 g dlm beg steril (0–4.4°C, guna kiub ais)." },
+      { id: 18, name: "Gonococcal Infections", icd11: "1A70–1A7Z", alias: "gonorea", subunit: "HIV", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "—", note: "Notifikasi hanya kes confirmed (7 hari).", sample: "Swab uretra / serviks / HVS / konjunktiva dalam Amies Charcoal · Hantar <6 jam pada suhu bilik · Borang MKAK-BPU-U01/Rev2018." },
+      { id: 19, name: "Haemophilus Influenzae Disease", icd11: "1C41, XN0FG", alias: "", subunit: "SURVELAN", type: "Laboratory", duration: "NA", labNeeded: "Yes", refLab: "IMR", note: "Survelan berasaskan makmal kebangsaan.", sample: "CSF 1–3 mL (kultur mesti sampai <1 jam) / Sputum / NP swab (Amies Charcoal) · Borang MKAK-BPU-U01/Rev2018." },
+      { id: 20, name: "Hand, Foot and Mouth Disease (HFMD)", icd11: "1F05.0", alias: "tangan kaki mulut", subunit: "ZOONOSIS", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR", note: "Notifikasi semua kes suspected & confirmed (24 jam). Wabak: ≥2 kes dalam 1 IP (5 hari).", sample: "Swab ulser mulut / vesikel / tekak / rektal dalam VTM, atau najis 5 mL (≤5 hari onset) · 2–8°C · Borang Permohonan Ujian Makmal HFMD." },
+      { id: 21, name: "HIV Infection", icd11: "1C60–1C62.Z", alias: "hiv", subunit: "HIV", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "—", note: "Notifikasi semua kes HIV positif (7 hari)." },
+      { id: 22, name: "Influenza-like Illness (ILI)", icd11: "1E32", alias: "selesema", subunit: "SURVELAN", type: "Administrative (Sentinel)", duration: "24 hours for cluster", labNeeded: "No", refLab: "NPHL, IMR, UMMC", note: "Notifikasi kluster (24 jam). Pengesahan makmal tidak wajib untuk data survelan ILI.", sample: "Throat / NP swab dalam VTM (≤5 hari onset) · 2–8°C · Borang Survelan ILI / MKAK-BPU-U01." },
+      { id: 23, name: "Life Threatening Microorganism", icd11: "Schedule 1 [Act 342]", alias: "", subunit: "SURVELAN", type: "Immediately Notifiable Condition", duration: "24 hours", labNeeded: "Yes", refLab: "NPHL, IMR, Other designated national or international reference laboratories as determined by the Ministry of Health Malaysia.", note: "Notifikasi segera semua kes suspected, probable & confirmed dalam 24 jam.", sample: "Ikut patogen disyaki & patuhi prosedur biosafety/triple packaging. Hubungi Hotline Wabak MKAK (017-219 7439) sebelum menghantar sampel." },
+      { id: 24, name: "Leprosy (Hansen’s Disease)", icd11: "1B20–1B20.Z", alias: "kusta", subunit: "TIBI", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "NPHL", note: "Notifikasi dalam 7 hari. Wajib buat Slit Skin Smear (SSS) & biopsi kulit sebelum rawatan.", sample: "Slit Skin Smear (SSS) & Biopsi kulit (min 4×12 mm atau 5 mm punch biopsy, tanpa pengawet / etanol 70% utk PCR) · 2–8°C · Borang PER-PAT 301 / Viabiliti M. leprae." },
+      { id: 25, name: "Leptospirosis", icd11: "1B91", alias: "kencing tikus", subunit: "ZOONOSIS", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR", note: "Notifikasi kes probable & confirmed (24 jam). Wabak: >1 kes dalam 1 IP.", sample: "Klinikal: Serum 3 mL (Plain tube, MAT/IgM; sertakan keputusan IgM utk MAT) atau Plasma EDTA 3 mL (PCR) · 2–8°C · Borang MKAK-BPU-U01. Persekitaran: Air ≥250 mL / Tanah ≥200 g dlm Whirl-Pak (wajib rekod suhu & pH, Borang MKAK/BP/ENV/01)." },
+      { id: 26, name: "Lymphatic Filariasis", icd11: "1F66.3–1F66.3Z", alias: "untut", subunit: "VEKTOR", type: "Administrative", duration: "7 days", labNeeded: "No", refLab: "NPHL, IMR", note: "Notifikasi semua kes confirmed (7 hari).", sample: "Slaid darah tebal (60 µL thick blood smear, diambil waktu malam) dalam kotak slaid · Borang PER PATH 301." },
+      { id: 27, name: "Malaria", icd11: "1F40–1F4Z", alias: "", subunit: "VEKTOR", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "NPHL, IMR", note: "Notifikasi semua kes suspected (7 hari). Kes confirmed BFMP positif perlu didaftar dalam 24 jam.", sample: "Slaid BFMP (thick & thin smear) + Darah EDTA 3–5 mL (2–8°C) atau Dried Blood Spot (qPCR) · Borang PER PATH 301." },
+      { id: 28, name: "Marburg Virus Disease (MVD)", icd11: "1D60.10, 1D60.1Z", alias: "", subunit: "SURVELAN", type: "Administrative", duration: "24 hours", labNeeded: "Yes", refLab: "NPHL, IMR", note: "Notifikasi semua kes suspected (24 jam). BSL-4 / Risk Group 4. Pantau kontak selama 21 hari.", sample: "Whole blood / Serum (triple packaging, BSL-4) · Hubungi makmal rujukan terlebih dahulu sebelum pengambilan & penghantaran sampel." },
+      { id: 29, name: "Measles", icd11: "1F03", alias: "campak", subunit: "VPD", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL", note: "Notifikasi semua kes suspected (24 jam).", sample: "Serum 2–4 mL (Plain tube, ≤28 hari ruam) + Throat/NP swab dlm VTM (1–7 hari ruam) atau Urin 10 mL · 2–8°C · Borang MSLF:01/2004." },
+      { id: 30, name: "Melioidosis", icd11: "1C42", alias: "", subunit: "ZOONOSIS", type: "Administrative", duration: "7 days", labNeeded: "Yes", refLab: "NPHL, IMR", note: "Notifikasi kes probable & confirmed (7 hari). Wabak: ≥2 kes dalam 1 IP (21 hari).", sample: "Klinikal: Sputum/BAL 1–3 mL, Serum 3 mL (Plain tube, IFAT), atau Darah EDTA (PCR) · 2–8°C · Borang MKAK-BPU-U01. Persekitaran: Tanah/Air ≥200 g/mL dlm Whirl-Pak (Borang MKAK/BP/ENV/01)." },
+      { id: 31, name: "Middle East Respiratory Syndrome Coronavirus (MERS-CoV)", icd11: "1D64", alias: "mers", subunit: "ZOONOSIS", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR", note: "Notifikasi semua kes suspected (24 jam). ≥1 kes probable/confirmed = Wabak. Pantau kontak 14 hari.", sample: "Sputum / NPA / BAL (1–3 mL) atau Throat / NP swab dalam VTM (≤5 hari onset) · 2–8°C · Borang MKAK-BPU-U01." },
+      { id: 32, name: "Mpox", icd11: "1E71", alias: "monkeypox cacar monyet", subunit: "ZOONOSIS", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR", note: "Notifikasi semua kes suspected (24 jam). Perintah pemerhatian Seksyen 15(1) Akta 342 selama 21 hari.", sample: "Swab cecair lesi, spesimen kulit atau keruping (crusts) untuk Real-Time PCR · 2–8°C · Borang MKAK-BPU-U01." },
+      { id: 33, name: "Mumps", icd11: "1D80", alias: "beguk", subunit: "VPD", type: "Event-based", duration: "24 hours for cluster", labNeeded: "No", refLab: "NPHL", note: "Hanya kluster/wabak perlu dinotifikasi & disiasat dalam 24 jam.", sample: "Oral / buccal swab dalam VTM atau Saliva 3–5 mL (≤5 hari onset) · 2–8°C · Borang MKAK-BPU-U01." },
+      { id: 34, name: "Nipah Virus (NiV) Infection", icd11: "1D6Y & XN931", alias: "nipah", subunit: "SURVELAN", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR", note: "Notifikasi semua kes suspected (24 jam). 1 kes disahkan = Wabak (siasatan bersama DVS/PERHILITAN).", sample: "CSF 1–3 mL (pilihan utama), Throat swab (VTM), Urin pagi 10 mL, atau Serum 2–4 mL (≤5 hari onset) · 2–8°C · Borang MKAK-BPU-U01." },
+      { id: 35, name: "Pertussis (Whooping Cough)", icd11: "1C12", alias: "batuk kokol", subunit: "VPD", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "NPHL", note: "Notifikasi semua kes suspected (7 hari).", sample: "NP aspirat atau NP swab (flocked/Dacron dlm Amies; JANGAN guna swab kapas/kalsium alginat) · Kultur: suhu bilik (jangan sejuk); PCR: 2–8°C · Borang MKAK-BPU-U01/Rev2018." },
+      { id: 36, name: "Plague", icd11: "1B93–1B93.Z", alias: "hawar", subunit: "ZOONOSIS", type: "Mandatory", duration: "24 hours", labNeeded: "Yes", refLab: "NPHL, IMR", note: "Notifikasi semua kes suspected (24 jam) & wajib lapor ke WHO dalam 24 jam.", sample: "Aspirat bubo, darah, CSF atau kahak untuk kultur Y. pestis / paired sera · Hubungi makmal rujukan sebelum hantar." },
+      { id: 37, name: "Q Fever", icd11: "1C33", alias: "", subunit: "SURVELAN", type: "Laboratory", duration: "7 days", labNeeded: "Yes", refLab: "NPHL", note: "Survelan berasaskan makmal (NPHL). NPHL notifikasi Sektor Zoonosis dalam 7 hari.", sample: "Serum 3 mL (Plain tube, IgG/IgM C. burnetii) · 2–8°C · Borang MKAK-BPU-U01/Rev2018." },
+      { id: 38, name: "Rabies", icd11: "1C82", alias: "anjing gila", subunit: "ZOONOSIS", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR, Veterinary Research Institute", note: "Notifikasi semua kes suspected (24 jam). 1 kes disahkan = Wabak (tindakan bersama KKM & DVS).", sample: "Saliva 1–3 mL, biopsi kulit folikel rambut di tengkuk (nape of neck), atau tisu otak (post-mortem) · 2–8°C · Borang MKAK-BPU-U01." },
+      { id: 39, name: "Relapsing Fever", icd11: "1C1J–1C1J.1", alias: "", subunit: "VEKTOR", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "NPHL, IMR", note: "Notifikasi semua kes suspected (7 hari).", sample: "Slaid darah periferi (thick & thin smear, diambil semasa episod demam) · Hantar ke makmal rujukan." },
+      { id: 40, name: "Rubella", icd11: "1F02", alias: "", subunit: "VPD", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL", note: "Notifikasi semua kes suspected (24 jam) — survelan bersepadu bersama Measles.", sample: "Serum 1–3 mL (Plain tube), Urin pagi 10 mL, atau Throat swab dalam VTM (≤5 hari onset) · 2–8°C · Borang MSLF:01/2004." },
+      { id: 41, name: "Rubella - Congenital Syndrome", icd11: "KA62.8", alias: "", subunit: "VPD", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "NPHL", note: "Notifikasi semua kes suspected (7 hari).", sample: "Serum bayi (IgM/IgG), Throat/NP swab (VTM), atau Urin · 2–8°C · Borang MSLF:01/2004." },
+      { id: 42, name: "Salmonellosis", icd11: "1A09.0", alias: "", subunit: "FWBD", type: "Laboratory", duration: "7 days", labNeeded: "Yes", refLab: "NPHL, IMR", note: "Survelan makmal (selain Typhi/Paratyphi). Hantar isolat ke NPHL/PHL Ipoh/IMR dalam 7 hari.", sample: "Najis segar 3–5 g (<2 jam, 2–8°C) atau Rectal swab dlm Cary-Blair (suhu bilik), atau isolat tulen pada Nutrient Agar slant (serotyping) · Borang MKAK-BPU-U01/Rev2018." },
+      { id: 43, name: "Severe Acute Respiratory Infection (SARI)", icd11: "CA4Z", alias: "sari", subunit: "SURVELAN", type: "Administrative (Sentinel)", duration: "24 hours for cluster", labNeeded: "No", refLab: "IMR, UMMC", note: "Notifikasi kluster (24 jam). Pengesahan makmal tidak wajib untuk data survelan SARI.", sample: "Throat / NP swab dalam VTM atau aspirat pernafasan · 2–8°C." },
+      { id: 44, name: "Severe Acute Respiratory Syndrome (SARS)", icd11: "1D65", alias: "sars", subunit: "SURVELAN", type: "Administrative", duration: "24 hours", labNeeded: "Yes", refLab: "NPHL, IMR, UMMC", note: "Notifikasi semua kes suspected (24 jam).", sample: "Sekurang-kurangnya 2 jenis spesimen berbeza (cth: NP swab/aspirat dalam VTM & najis) untuk RT-PCR · 2–8°C · Borang Khas SARS." },
+      { id: 45, name: "Syphilis", icd11: "1A60–1A6Z", alias: "sifilis", subunit: "HIV", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "—", note: "Notifikasi semua kes confirmed (7 hari).", sample: "Serum / Plasma 3 mL (Plain tube, RPR/TPPA) · 2–8°C · Elakkan sampel haemolysed." },
+      { id: 46, name: "Tetanus Neonatorum or Neonatal Tetanus", icd11: "1C15", alias: "kancing gigi", subunit: "VPD", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "—", note: "Notifikasi semua kes suspected (7 hari). Pengesahan makmal tidak diperlukan." },
+      { id: 47, name: "Tetanus - Other", icd11: "1C13, 1C14", alias: "kancing gigi", subunit: "VPD", type: "Mandatory", duration: "7 days", labNeeded: "No", refLab: "—", note: "Notifikasi semua kes suspected (7 hari). Pengesahan makmal tidak diperlukan." },
+      { id: 48, name: "Tuberculosis", icd11: "1B10–1B1Z", alias: "tibi tb batuk kering", subunit: "TIBI", type: "Mandatory", duration: "24 hours", labNeeded: "Yes", refLab: "NPHL", note: "Notifikasi dalam 24 jam bagi kes disahkan bakteriologi atau didiagnosis secara klinikal.", sample: "Kahak awal pagi 3–5 mL (bekas kalis bocor; sekurang-kurangnya 2 spesimen untuk kultur) · 4–8°C (jangan bekukan) · Borang TBIS 20C / PER PAT 301." },
+      { id: 49, name: "Typhoid/ Paratyphoid", icd11: "1A07–1A07.Z", alias: "demam kepialu", subunit: "FWBD", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "NPHL, IMR", note: "Notifikasi semua kes suspected (7 hari); hanya kes confirmed didaftarkan. Pengendali makanan dilarang kerja hingga negatif.", sample: "Najis segar 3–5 g (<2 jam, 2–8°C) atau Rectal swab dalam Cary-Blair (suhu bilik, wajib ada kesan najis) · Borang MKAK-BPU-U01/Rev2018." },
+      { id: 50, name: "Typhus and Other Rickettsioses", icd11: "1C30–1C30.Z", alias: "tifus", subunit: "MALARIA", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "IMR; Hospital Raja Permaisuri Bainun (Northen Region); Hospital Sungai Buloh (Central Region); Hospital Sultan Ismail (Southern Region); Hospital Sultanah Zahirah (East Coast Region)", note: "Notifikasi semua kes suspected (7 hari).", sample: "Darah/eschar (PCR ≤7–10 hari onset) atau paired serum (IFA/IIP) · Hantar ke IMR / hospital rujukan zon." },
+      { id: 51, name: "Viral Hepatitis A", icd11: "1E50.0", alias: "hepatitis a", subunit: "FWBD", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "NPHL", note: "Notifikasi semua kes suspected & confirmed (7 hari).", sample: "Serum (anti-HAV IgM); untuk wabak di MKAK: Najis segar 5 mL atau Rectal swab dalam VTM (RT-PCR) · 2–8°C · Borang MKAK-BPU-U01." },
+      { id: 52, name: "Viral Hepatitis B", icd11: "1E50.1", alias: "hepatitis b", subunit: "VPD", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "IMR", note: "Notifikasi semua kes confirmed akut & kronik (7 hari)." },
+      { id: 53, name: "Viral Hepatitis C", icd11: "1E51.0–1E51.1", alias: "hepatitis c", subunit: "HIV", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "—", note: "Notifikasi semua kes probable & confirmed (7 hari)." },
+      { id: 54, name: "Viral Hepatitis – Others (Hepatitis D and Hepatitis E)", icd11: "1E50.3, 1E50.4", alias: "hepatitis d e", subunit: "SURVELAN", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "IMR", note: "Notifikasi semua kes akut confirmed (7 hari)." },
+      { id: 55, name: "Viral Japanese Encephalitis", icd11: "1C85", alias: "je", subunit: "VEKTOR", type: "Mandatory", duration: "7 days", labNeeded: "Yes", refLab: "NPHL", note: "Notifikasi semua kes confirmed (7 hari). Tanpa pengesahan JE, notifikasi sebagai Viral Encephalitis.", sample: "CSF 1 mL atau Serum 2–4 mL (Plain tube, ≤5 hari onset) · 2–8°C · Borang MKAK-BPU-U01/Rev2018." },
+      { id: 56, name: "Yaws", icd11: "1C1D–1C1D.3", alias: "puru", subunit: "ZOONOSIS", type: "Administrative", duration: "7 days", labNeeded: "Yes", refLab: "NPHL, IMR", note: "Notifikasi kes probable & confirmed (7 hari). 1 kes = aktifkan carian kes & rawatan (Morges Strategy).", sample: "Serum (ujian serologi berganda RPR & TPPA) atau swab lesi kulit untuk PCR." },
+      { id: 57, name: "Yellow Fever", icd11: "1D47", alias: "demam kuning", subunit: "SURVELAN", type: "Mandatory", duration: "24 hours", labNeeded: "Yes", refLab: "NPHL, IMR", note: "Notifikasi semua kes suspected (24 jam) & wajib lapor ke WHO dalam 24 jam.", sample: "Serum 2–4 mL (Plain tube) atau CSF 1 mL (≤5 hari onset) · 2–8°C · Borang MKAK-BPU-U01/Rev2018." },
+      { id: 58, name: "Zika Virus Disease", icd11: "1D48, KA62.0", alias: "zika", subunit: "VEKTOR", type: "Mandatory", duration: "24 hours", labNeeded: "No", refLab: "NPHL, IMR", note: "Notifikasi semua kes suspected (24 jam). Termasuk GBS & mikrosefali.", sample: "Serum 2–4 mL (Plain tube) atau CSF 1 mL / Urin (≤5 hari onset) · 2–8°C · Borang MKAK-BPU-U01/Rev2018." }
     ];
 
     // Complete Incubation Period (1 IP & 2 IP) dataset from Zoonosis.pdf
@@ -1103,6 +1206,10 @@
       document.getElementById('modalDuration').textContent = item.ip1;
       document.getElementById('modalLabLabel').textContent = 'Tempoh 2 IP';
       document.getElementById('modalLab').textContent = item.ip2;
+      const noteBox = document.getElementById('modalNoteBox');
+      if (noteBox) noteBox.classList.add('hidden');
+      const sampleBox = document.getElementById('modalSampleBox');
+      if (sampleBox) sampleBox.classList.add('hidden');
       document.getElementById('ipCalculatorSection').classList.remove('hidden');
       const dateInput = document.getElementById('ipStartDate');
       if (!dateInput.value) {
@@ -1172,7 +1279,8 @@
       if (!d) return;
       currentIPItem = null;
       saveRecent(id);
-      document.getElementById('modalNo').textContent = `Disease #${d.id} · Ref : MOH 4th Edition 2026`;
+      const icdText = d.icd11 ? ` · ICD-11: ${d.icd11}` : '';
+      document.getElementById('modalNo').textContent = `Disease #${d.id}${icdText}`;
       document.getElementById('modalTitle').textContent = d.name;
       document.getElementById('modalBadges').innerHTML = `${getSubunitBadge(d.subunit)} ${getDurationBadge(d.duration)} ${getLabBadge(d.labNeeded)}`;
       document.getElementById('modalSubunit').textContent = d.subunit;
@@ -1180,6 +1288,26 @@
       document.getElementById('modalDuration').textContent = d.duration;
       document.getElementById('modalLabLabel').textContent = 'Lab Needed to Notify';
       document.getElementById('modalLab').textContent = d.labNeeded;
+      const noteBox = document.getElementById('modalNoteBox');
+      const noteText = document.getElementById('modalNoteText');
+      if (noteBox && noteText) {
+        if (d.note) {
+          noteText.textContent = d.note;
+          noteBox.classList.remove('hidden');
+        } else {
+          noteBox.classList.add('hidden');
+        }
+      }
+      const sampleBox = document.getElementById('modalSampleBox');
+      const sampleText = document.getElementById('modalSampleText');
+      if (sampleBox && sampleText) {
+        if (d.sample) {
+          sampleText.textContent = d.sample;
+          sampleBox.classList.remove('hidden');
+        } else {
+          sampleBox.classList.add('hidden');
+        }
+      }
       document.getElementById('ipCalculatorSection').classList.add('hidden');
       document.getElementById('detailModal').classList.remove('hidden');
     }
